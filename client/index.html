@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Ticket Booking</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Load Vizme library -->
+    <script src="/vizme.js"></script>
+
+    <!-- Initialize Vizme -->
+    <script>
+      window.vizme = new window.Vizme({
+        apiKey: 'mk_c9415b562edae54515713fd6b2fff67b133e5c12103741287628f5e236f19c2a',
+        endpoint: 'http://localhost:3000/api/v1/metrics',
+        autoTrack: true,
+      });
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
